@@ -1,0 +1,10 @@
+#num = input("Enter the value of num: ")
+#a,b = num.split("")
+a,b = input("Enter the value of a, b:").split(",")
+x=int(a)
+y=int(b)
+
+print(a,b)
+print(type(a))
+print("Sum = ",x+y)
+print(f"Sum:{x+y}")
